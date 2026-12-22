@@ -274,6 +274,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/poplar/proprietary/vendor/etc/customization/modem/amss_fsg_poplar_vodafone_uk_tar.mbn:$(TARGET_COPY_OUT_VENDOR)/etc/customization/modem/amss_fsg_poplar_vodafone_uk_tar.mbn \
     vendor/sony/poplar/proprietary/vendor/etc/customization/modem/amss_fsg_poplar_vodafone_uk_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_VENDOR)/etc/customization/modem/amss_fsg_poplar_vodafone_uk_volte_vowifi_tar.mbn \
     vendor/sony/poplar/proprietary/vendor/etc/customization/modem/amss_fsg_poplar_wind_canada_tar.mbn:$(TARGET_COPY_OUT_VENDOR)/etc/customization/modem/amss_fsg_poplar_wind_canada_tar.mbn \
+    vendor/sony/poplar/proprietary/vendor/etc/nfc_settings.conf:$(TARGET_COPY_OUT_VENDOR)/etc/nfc_settings.conf \
     vendor/sony/poplar/proprietary/vendor/etc/qdcm_calib_data_6.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_6.xml \
     vendor/sony/poplar/proprietary/vendor/etc/qdcm_calib_data_9.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_9.xml \
     vendor/sony/poplar/proprietary/vendor/etc/sensors/sensor_def_somc_product.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sensor_def_somc_product.conf \
