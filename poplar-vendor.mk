@@ -288,9 +288,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/poplar/proprietary/vendor/firmware/tzfingerprint.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/tzfingerprint.mdt \
     vendor/sony/poplar/proprietary/vendor/usr/idc/clearpad.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/clearpad.idc
 
-PRODUCT_PACKAGES += \
-    lib_fpc_tac_shared \
-    fpc_fingerprint@2.1_HIDL-service
+PRODUCT_PACKAGES +=
 
 PRODUCT_PACKAGES += \
     vendor_etc_qdcm_calib_data_default_xml
