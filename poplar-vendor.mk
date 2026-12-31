@@ -6,6 +6,8 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/sony/poplar
 
 PRODUCT_COPY_FILES += \
+    vendor/sony/poplar/proprietary/vendor/etc/acdbdata/Sony/Sony_yoshino_Handset_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/Sony/Sony_yoshino_Handset_cal.acdb \
+    vendor/sony/poplar/proprietary/vendor/etc/acdbdata/Sony/Sony_yoshino_Speaker_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/Sony/Sony_yoshino_Speaker_cal.acdb \
     vendor/sony/poplar/proprietary/recovery/root/vendor/firmware/touch_module_id_0xe0.img:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/touch_module_id_0xe0.img \
     vendor/sony/poplar/proprietary/recovery/root/vendor/firmware/touch_module_id_0xe1.img:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/touch_module_id_0xe1.img \
     vendor/sony/poplar/proprietary/vendor/camera/SEM13BS1/color_ctrl.dat:$(TARGET_COPY_OUT_VENDOR)/camera/SEM13BS1/color_ctrl.dat \
